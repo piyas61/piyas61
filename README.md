@@ -15,8 +15,7 @@
 
 -  Computer Science Student
 -  Passionate about Software Development & Problem Solving
--  Currently learning **Advanced Java, DSA, PostgreSQL & Linux**
--  Exploring **Backend Development & ERP Systems**
+-  Currently learning **Advanced Java, DSA, Linux**
 -  Love building real-world applications
 
 ---
