@@ -40,8 +40,6 @@
 
 - Advanced Java Concepts
 - Data Structures & Algorithms
-- PostgreSQL Database Design
-- ERP System Development
 - Linux & Virtual Machines
 
 ---
@@ -56,9 +54,6 @@
 ---
 
 ##  Featured Projects
-
-###  Multi Shop ERP System
-> Modern ERP system for managing shops, inventory, payroll, sales & purchases.
 
 ###  Java Management System
 > Console/Desktop-based Java management application.
