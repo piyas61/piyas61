@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 150" role="img" aria-labelledby="title desc">
+  <title id="title">PIYAS GitHub artwork</title>
+  <desc id="desc">The name PIYAS formed from green contribution-style squares.</desc>
+  <defs>
+    <pattern id="empty" width="14" height="14" patternUnits="userSpaceOnUse">
+      <rect x="1" y="1" width="10" height="10" rx="2" fill="#30363d"/>
+    </pattern>
+    <pattern id="filled" width="14" height="14" patternUnits="userSpaceOnUse">
+      <rect x="1" y="1" width="10" height="10" rx="2" fill="#39d353"/>
+    </pattern>
+    <mask id="name">
+      <text x="380" y="116" text-anchor="middle" fill="white" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-weight="900" font-size="122" letter-spacing="-10">PIYAS</text>
+    </mask>
+  </defs>
+  <rect width="760" height="150" rx="12" fill="#0d1117"/>
+  <rect x="16" y="16" width="728" height="118" fill="url(#empty)"/>
+  <rect x="16" y="16" width="728" height="118" fill="url(#filled)" mask="url(#name)"/>
+</svg>

@@ -1,7 +1,7 @@
 name: Snake Animation SVG
 
 on:
-    schedule: # Execute every 12 hours
+    schedule: # Execute every Sunday at 00:00 UTC
         - cron: '0 0 * * 0'
 
     # allows to manually run the job at any time

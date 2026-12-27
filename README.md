@@ -25,7 +25,7 @@
 ###  Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,c,c++" />
+  <img src="https://skillicons.dev/icons?i=java,c,cpp" alt="Java, C and C++" />
 </p>
 
 ###  Technologies & Tools
@@ -63,20 +63,10 @@
 
 ---
 
-##  GitHub Stats
+##  GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight" height="170" />
-  
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight" height="170" />
-</p>
-
----
-
-##  Most Used Languages
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=piyas61&theme=tokyonight" height="170" alt="GitHub contribution streak for piyas61" />
 </p>
 
 ---
@@ -84,7 +74,16 @@
 ##  GitHub Artwork
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/piyas61/piyas61/master/gitartwork.svg" alt="gitartwork" />
+  <img src="gitartwork.svg" alt="PIYAS artwork made from contribution-style squares" />
+</p>
+
+##  Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/piyas61/piyas61/output/github-contribution-grid-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/piyas61/piyas61/output/github-contribution-grid-snake.svg" alt="Animated snake moving across the contribution grid" />
+  </picture>
 </p>
 
 ---
@@ -92,15 +91,11 @@
 ##  Connect With Me
 
 <p align="left">
-  <a href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank">
+  <a href="https://github.com/piyas61" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-
-  <a href="mailto:yourmail@gmail.com">
+  <a href="mailto:mdsalauddin687877@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
