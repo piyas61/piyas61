@@ -19,24 +19,32 @@ I enjoy turning what I learn into practical software. My work has grown from C a
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=c,cpp,java,html,css,js" alt="C, C++, Java, HTML, CSS and JavaScript icons" height="40" />
-
-C · C++ · Java · HTML · CSS · JavaScript
+<p>
+  <img src="https://skillicons.dev/icons?i=c" alt="C" width="28" height="28" align="middle" />&nbsp;C ·
+  <img src="https://skillicons.dev/icons?i=cpp" alt="C++" width="28" height="28" align="middle" />&nbsp;C++ ·
+  <img src="https://skillicons.dev/icons?i=java" alt="Java" width="28" height="28" align="middle" />&nbsp;Java ·
+  <img src="https://skillicons.dev/icons?i=html" alt="HTML" width="28" height="28" align="middle" />&nbsp;HTML ·
+  <img src="https://skillicons.dev/icons?i=css" alt="CSS" width="28" height="28" align="middle" />&nbsp;CSS ·
+  <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" width="28" height="28" align="middle" />&nbsp;JavaScript
+</p>
 
 **Software development:** Java Swing, object-oriented programming and CSV-based data storage
 
 **Tools**
 
-<img src="https://skillicons.dev/icons?i=git,github,maven,vscode" alt="Git, GitHub, Maven and VS Code icons" height="40" />
-
-Git · GitHub · Maven · VS Code
+<p>
+  <img src="https://skillicons.dev/icons?i=git" alt="Git" width="28" height="28" align="middle" />&nbsp;Git ·
+  <img src="https://skillicons.dev/icons?i=github" alt="GitHub" width="28" height="28" align="middle" />&nbsp;GitHub ·
+  <img src="https://skillicons.dev/icons?i=maven" alt="Maven" width="28" height="28" align="middle" />&nbsp;Maven ·
+  <img src="https://skillicons.dev/icons?i=vscode" alt="VS Code" width="28" height="28" align="middle" />&nbsp;VS Code
+</p>
 
 ## 🚀 Featured projects
 
-- <img src="https://skillicons.dev/icons?i=java" alt="Java" width="22" height="22" /> **[E-sports Arena](https://portfolio-ten-flax-19.vercel.app/project.html?id=esports)** — A Java desktop application for managing teams, tournament brackets, match schedules and results.
-- <img src="https://skillicons.dev/icons?i=java" alt="Java" width="22" height="22" /> **[Payroll Management System](https://portfolio-ten-flax-19.vercel.app/project.html?id=payroll)** — A Java Swing application for employee records, monthly payroll, payslips and reports.
-- <img src="https://skillicons.dev/icons?i=java" alt="Java" width="22" height="22" /> **[Vehicle Rental Management System — Java](https://portfolio-ten-flax-19.vercel.app/project.html?id=java-rental)** — A desktop system for bookings, reservations, returns, receipts and fleet management.
-- <img src="https://skillicons.dev/icons?i=cpp" alt="C++" width="22" height="22" /> **[Vehicle Rental Management System — C++](https://portfolio-ten-flax-19.vercel.app/project.html?id=cpp-rental)** — A console application for rental records, fee calculations and CSV storage.
+- <img src="https://skillicons.dev/icons?i=java" alt="Java" width="22" height="22" align="middle" />&nbsp;**[E-sports Arena](https://portfolio-ten-flax-19.vercel.app/project.html?id=esports)** — A Java desktop application for managing teams, tournament brackets, match schedules and results.
+- <img src="https://skillicons.dev/icons?i=java" alt="Java" width="22" height="22" align="middle" />&nbsp;**[Payroll Management System](https://portfolio-ten-flax-19.vercel.app/project.html?id=payroll)** — A Java Swing application for employee records, monthly payroll, payslips and reports.
+- <img src="https://skillicons.dev/icons?i=java" alt="Java" width="22" height="22" align="middle" />&nbsp;**[Vehicle Rental Management System — Java](https://portfolio-ten-flax-19.vercel.app/project.html?id=java-rental)** — A desktop system for bookings, reservations, returns, receipts and fleet management.
+- <img src="https://skillicons.dev/icons?i=cpp" alt="C++" width="22" height="22" align="middle" />&nbsp;**[Vehicle Rental Management System — C++](https://portfolio-ten-flax-19.vercel.app/project.html?id=cpp-rental)** — A console application for rental records, fee calculations and CSV storage.
 
 ## 📚 What I’m learning
 
