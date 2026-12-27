@@ -50,7 +50,12 @@ I’m strengthening my programming fundamentals and problem-solving skills while
 </p>
 
 ## Connect
+📧 **Email**
 
-- [Portfolio](https://portfolio-ten-flax-19.vercel.app/)
-- [GitHub](https://github.com/piyas61)
-- [Email](mailto:mdsalauddin687877@gmail.com)
+> mdsalauddin687877@gmail.com
+
+🌐 **Portfolio**
+
+> https://portfolio-ten-flax-19.vercel.app/
+
+💼 **LinkedIn**
