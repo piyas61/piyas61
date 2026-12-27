@@ -15,24 +15,34 @@ I enjoy turning what I learn into practical software. My work has grown from C a
 
 [Explore my portfolio](https://portfolio-ten-flax-19.vercel.app/)
 
-## Skills and tools
+## 🛠️ Skills and tools
 
-- **Languages:** C, C++, Java, HTML, CSS and JavaScript
-- **Software development:** Java Swing, object-oriented programming and CSV-based data storage
-- **Tools:** Git, GitHub, Maven and VS Code
+**Languages**
 
-## Featured projects
+<img src="https://skillicons.dev/icons?i=c,cpp,java,html,css,js" alt="C, C++, Java, HTML, CSS and JavaScript icons" height="40" />
 
-- **[E-sports Arena](https://portfolio-ten-flax-19.vercel.app/project.html?id=esports)** — A Java desktop application for managing teams, tournament brackets, match schedules and results.
-- **[Payroll Management System](https://portfolio-ten-flax-19.vercel.app/project.html?id=payroll)** — A Java Swing application for employee records, monthly payroll, payslips and reports.
-- **[Vehicle Rental Management System — Java](https://portfolio-ten-flax-19.vercel.app/project.html?id=java-rental)** — A desktop system for bookings, reservations, returns, receipts and fleet management.
-- **[Vehicle Rental Management System — C++](https://portfolio-ten-flax-19.vercel.app/project.html?id=cpp-rental)** — A console application for rental records, fee calculations and CSV storage.
+C · C++ · Java · HTML · CSS · JavaScript
 
-## What I’m learning
+**Software development:** Java Swing, object-oriented programming and CSV-based data storage
+
+**Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,maven,vscode" alt="Git, GitHub, Maven and VS Code icons" height="40" />
+
+Git · GitHub · Maven · VS Code
+
+## 🚀 Featured projects
+
+- <img src="https://skillicons.dev/icons?i=java" alt="Java" width="22" height="22" /> **[E-sports Arena](https://portfolio-ten-flax-19.vercel.app/project.html?id=esports)** — A Java desktop application for managing teams, tournament brackets, match schedules and results.
+- <img src="https://skillicons.dev/icons?i=java" alt="Java" width="22" height="22" /> **[Payroll Management System](https://portfolio-ten-flax-19.vercel.app/project.html?id=payroll)** — A Java Swing application for employee records, monthly payroll, payslips and reports.
+- <img src="https://skillicons.dev/icons?i=java" alt="Java" width="22" height="22" /> **[Vehicle Rental Management System — Java](https://portfolio-ten-flax-19.vercel.app/project.html?id=java-rental)** — A desktop system for bookings, reservations, returns, receipts and fleet management.
+- <img src="https://skillicons.dev/icons?i=cpp" alt="C++" width="22" height="22" /> **[Vehicle Rental Management System — C++](https://portfolio-ten-flax-19.vercel.app/project.html?id=cpp-rental)** — A console application for rental records, fee calculations and CSV storage.
+
+## 📚 What I’m learning
 
 I’m strengthening my programming fundamentals and problem-solving skills while learning more about web development, data structures and cybersecurity. I’m interested in building software that is useful, clear and reliable.
 
-## GitHub activity
+## 📈 GitHub activity
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=piyas61&theme=tokyonight" height="170" alt="GitHub contribution streak for piyas61" />
@@ -49,7 +59,7 @@ I’m strengthening my programming fundamentals and problem-solving skills while
   </picture>
 </p>
 
-## Connect
+## 🤝 Connect
 📧 **Email**
 
 > mdsalauddin687877@gmail.com
