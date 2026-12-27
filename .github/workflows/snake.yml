@@ -1,8 +1,8 @@
 name: Snake Animation SVG
 
 on:
-    schedule: # Execute every Sunday at 00:00 UTC
-        - cron: '0 0 * * 0'
+    schedule: # Execute every 12 hours
+        - cron: '0 */12 * * *'
 
     # allows to manually run the job at any time
     workflow_dispatch:
