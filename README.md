@@ -1,5 +1,12 @@
-# Hi, I'm MD Sala Uddin
+<h1 align="center">Hi , I'm Md Sala Uddin</h1>
 
+<h3 align="center">
+ Computer Science Student |  Aspiring Software Developer | 🇧🇩 Bangladesh
+</h3>
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=Computer+Science+Student;Java+Developer;Problem+Solver;Always+Learning+New+Technologies" />
+</p>
 **Applied Science student · Aspiring software developer · Interested in cybersecurity**
 
 I’m from Bangladesh and currently based in Malaysia. I’m pursuing an American Degree Transfer Program in Applied Science at INTI International College, Subang Jaya.
